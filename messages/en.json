@@ -1,0 +1,121 @@
+{
+  "common": {
+    "welcome": "Welcome",
+    "home": "Home",
+    "login": "Login",
+    "signup": "Sign Up",
+    "logout": "Logout",
+    "language": "Language",
+    "english": "English",
+    "arabic": "Arabic",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "search": "Search",
+    "filter": "Filter",
+    "actions": "Actions"
+  },
+  "homepage": {
+    "title": "Citizen Services Portal",
+    "subtitle": "Your Gateway to Government Services",
+    "description": "The Citizen Services Portal is a comprehensive platform that allows citizens to log issues, request government services, and track the progress of their applications. Our mission is to make government services accessible, transparent, and efficient.",
+    "features": {
+      "title": "What You Can Do",
+      "issueReporting": "Report Issues",
+      "issueReportingDesc": "Log and track issues in your community or neighborhood",
+      "serviceRequests": "Request Services",
+      "serviceRequestsDesc": "Apply for ID renewal, license applications, and other government services",
+      "trackProgress": "Track Progress",
+      "trackProgressDesc": "Monitor the status of your requests and applications in real-time",
+      "getUpdates": "Get Updates",
+      "getUpdatesDesc": "Receive notifications about the status of your requests"
+    },
+    "getStarted": "Get Started",
+    "learnMore": "Learn More"
+  },
+  "auth": {
+    "signup": {
+      "title": "Create Your Account",
+      "subtitle": "Join thousands of citizens using our services",
+      "country": "Country",
+      "phone": "Phone Number",
+      "password": "Password",
+      "confirmPassword": "Confirm Password",
+      "createAccount": "Create Account",
+      "alreadyHaveAccount": "Already have an account?",
+      "signInHere": "Sign in here"
+    },
+    "login": {
+      "title": "Welcome Back",
+      "subtitle": "Sign in to your account",
+      "email": "Email",
+      "phone": "Phone Number",
+      "password": "Password",
+      "rememberMe": "Remember me",
+      "forgotPassword": "Forgot password?",
+      "signIn": "Sign In",
+      "dontHaveAccount": "Don't have an account?",
+      "signUpHere": "Sign up here",
+      "userType": "User Type",
+      "citizen": "Citizen",
+      "official": "Government Official",
+      "admin": "System Admin"
+    }
+  },
+  "dashboard": {
+    "citizen": {
+      "title": "Citizen Dashboard",
+      "makeRequest": "Make a Request",
+      "trackRequests": "Track Requests",
+      "myRequests": "My Requests",
+      "requestType": "Request Type",
+      "requestDetails": "Request Details",
+      "status": "Status",
+      "pending": "Pending",
+      "approved": "Approved",
+      "rejected": "Rejected",
+      "inProgress": "In Progress",
+      "completed": "Completed",
+      "withdraw": "Withdraw Request",
+      "updateRequest": "Update Request",
+      "newRequest": "New Request",
+      "requestTitle": "Request Title",
+      "description": "Description",
+      "attachments": "Attachments",
+      "idRenewal": "ID Renewal",
+      "licenseApplication": "License Application",
+      "other": "Other"
+    },
+    "official": {
+      "title": "Government Official Dashboard",
+      "manageRequests": "Manage Citizen Requests",
+      "pendingRequests": "Pending Requests",
+      "allRequests": "All Requests",
+      "approve": "Approve",
+      "reject": "Reject",
+      "notifyCitizen": "Notify Citizen",
+      "sendUpdate": "Send Update",
+      "updateStatus": "Update Status",
+      "assignTo": "Assign To",
+      "viewDetails": "View Details"
+    },
+    "admin": {
+      "title": "System Admin Dashboard",
+      "manageOfficials": "Manage Government Officials",
+      "addOfficial": "Add Official",
+      "editOfficial": "Edit Official",
+      "removeOfficial": "Remove Official",
+      "officialsByCountry": "Officials by Country",
+      "name": "Name",
+      "email": "Email",
+      "country": "Country",
+      "role": "Role"
+    }
+  }
+}
+

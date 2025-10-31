@@ -1,0 +1,121 @@
+{
+  "common": {
+    "welcome": "مرحباً",
+    "home": "الرئيسية",
+    "login": "تسجيل الدخول",
+    "signup": "إنشاء حساب",
+    "logout": "تسجيل الخروج",
+    "language": "اللغة",
+    "english": "الإنجليزية",
+    "arabic": "العربية",
+    "submit": "إرسال",
+    "cancel": "إلغاء",
+    "save": "حفظ",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "back": "رجوع",
+    "next": "التالي",
+    "previous": "السابق",
+    "search": "بحث",
+    "filter": "تصفية",
+    "actions": "الإجراءات"
+  },
+  "homepage": {
+    "title": "بوابة خدمات المواطنين",
+    "subtitle": "بوابتك إلى الخدمات الحكومية",
+    "description": "بوابة خدمات المواطنين هي منصة شاملة تتيح للمواطنين تسجيل المشكلات، وطلب الخدمات الحكومية، ومتابعة تقدم طلباتهم. مهمتنا هي جعل الخدمات الحكومية سهلة الوصول، شفافة، وفعالة.",
+    "features": {
+      "title": "ما يمكنك القيام به",
+      "issueReporting": "الإبلاغ عن المشكلات",
+      "issueReportingDesc": "سجل وتابع المشكلات في مجتمعك أو حيك",
+      "serviceRequests": "طلب الخدمات",
+      "serviceRequestsDesc": "التقدم لتجديد الهوية، وطلب رخص القيادة، وغيرها من الخدمات الحكومية",
+      "trackProgress": "متابعة التقدم",
+      "trackProgressDesc": "راقب حالة طلباتك وتطبيقاتك في الوقت الفعلي",
+      "getUpdates": "الحصول على التحديثات",
+      "getUpdatesDesc": "تلقي إشعارات حول حالة طلباتك"
+    },
+    "getStarted": "ابدأ الآن",
+    "learnMore": "اعرف المزيد"
+  },
+  "auth": {
+    "signup": {
+      "title": "إنشاء حسابك",
+      "subtitle": "انضم إلى آلاف المواطنين الذين يستخدمون خدماتنا",
+      "country": "الدولة",
+      "phone": "رقم الهاتف",
+      "password": "كلمة المرور",
+      "confirmPassword": "تأكيد كلمة المرور",
+      "createAccount": "إنشاء حساب",
+      "alreadyHaveAccount": "لديك حساب بالفعل؟",
+      "signInHere": "سجل الدخول هنا"
+    },
+    "login": {
+      "title": "مرحباً بعودتك",
+      "subtitle": "سجل الدخول إلى حسابك",
+      "email": "البريد الإلكتروني",
+      "phone": "رقم الهاتف",
+      "password": "كلمة المرور",
+      "rememberMe": "تذكرني",
+      "forgotPassword": "نسيت كلمة المرور؟",
+      "signIn": "تسجيل الدخول",
+      "dontHaveAccount": "ليس لديك حساب؟",
+      "signUpHere": "سجل هنا",
+      "userType": "نوع المستخدم",
+      "citizen": "مواطن",
+      "official": "موظف حكومي",
+      "admin": "مدير النظام"
+    }
+  },
+  "dashboard": {
+    "citizen": {
+      "title": "لوحة تحكم المواطن",
+      "makeRequest": "تقديم طلب",
+      "trackRequests": "تتبع الطلبات",
+      "myRequests": "طلباتي",
+      "requestType": "نوع الطلب",
+      "requestDetails": "تفاصيل الطلب",
+      "status": "الحالة",
+      "pending": "قيد الانتظار",
+      "approved": "موافق عليه",
+      "rejected": "مرفوض",
+      "inProgress": "قيد التنفيذ",
+      "completed": "مكتمل",
+      "withdraw": "سحب الطلب",
+      "updateRequest": "تحديث الطلب",
+      "newRequest": "طلب جديد",
+      "requestTitle": "عنوان الطلب",
+      "description": "الوصف",
+      "attachments": "المرفقات",
+      "idRenewal": "تجديد الهوية",
+      "licenseApplication": "طلب رخصة",
+      "other": "أخرى"
+    },
+    "official": {
+      "title": "لوحة تحكم الموظف الحكومي",
+      "manageRequests": "إدارة طلبات المواطنين",
+      "pendingRequests": "الطلبات المعلقة",
+      "allRequests": "جميع الطلبات",
+      "approve": "موافقة",
+      "reject": "رفض",
+      "notifyCitizen": "إشعار المواطن",
+      "sendUpdate": "إرسال تحديث",
+      "updateStatus": "تحديث الحالة",
+      "assignTo": "تعيين إلى",
+      "viewDetails": "عرض التفاصيل"
+    },
+    "admin": {
+      "title": "لوحة تحكم مدير النظام",
+      "manageOfficials": "إدارة الموظفين الحكوميين",
+      "addOfficial": "إضافة موظف",
+      "editOfficial": "تعديل موظف",
+      "removeOfficial": "إزالة موظف",
+      "officialsByCountry": "الموظفون حسب الدولة",
+      "name": "الاسم",
+      "email": "البريد الإلكتروني",
+      "country": "الدولة",
+      "role": "الدور"
+    }
+  }
+}
+
